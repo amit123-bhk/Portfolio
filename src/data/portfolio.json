@@ -1,0 +1,374 @@
+{
+  "personal": {
+    "name": "Amit Yadav",
+    "title": "B.Tech CSE Student",
+    "tagline": "Full Stack Developer & Competitive Programmer",
+    "bio": "I'm a passionate Computer Science Engineering student at Lovely Professional University, building scalable web applications with the MERN stack. I love turning complex problems into elegant solutions — from crafting pixel-perfect UIs to designing robust backend architectures.",
+    "careerGoal": "Aspiring to join a forward-thinking tech company where I can contribute to meaningful products, grow as a full-stack engineer, and make an impact through clean code and innovative thinking.",
+    "interests": ["Full Stack Development", "Data Structures & Algorithms", "Open Source", "Competitive Programming", "System Design"],
+    "location": "Phagwara, Punjab, India",
+    "email": "amityadav123.bhk@gmail.com",
+    "phone": "+91 7681915658",
+    "linkedin": "https://www.linkedin.com/in/amityadav-/",
+    "github": "https://github.com/amit123-bhk",
+    "resume": "/resume.pdf",
+    "profileImage": "/profile.jpg"
+  },
+  "education": [
+    {
+      "id": 1,
+      "institution": "Lovely Professional University",
+      "location": "Phagwara, Punjab",
+      "degree": "Bachelor of Technology",
+      "field": "Computer Science and Engineering",
+      "duration": "Aug 2023 – Present",
+      "score": "CGPA: 8.7",
+      "scoreType": "cgpa",
+      "courses": ["Data Structures & Algorithms", "Operating Systems", "DBMS", "Computer Networks", "OOP", "Web Development"],
+      "icon": "🎓"
+    },
+    {
+      "id": 2,
+      "institution": "Army School Bareilly Cantt",
+      "location": "Uttar Pradesh",
+      "degree": "Intermediate (12th)",
+      "field": "PCM",
+      "duration": "Apr 2021 – Jul 2022",
+      "score": "Percentage: 83.4%",
+      "scoreType": "percentage",
+      "courses": ["Physics", "Chemistry", "Mathematics"],
+      "icon": "📚"
+    },
+    {
+      "id": 3,
+      "institution": "Army Public School Jalandhar Cantt",
+      "location": "Punjab",
+      "degree": "Matriculation (10th)",
+      "field": "General Studies",
+      "duration": "Mar 2019 – Jul 2020",
+      "score": "Percentage: 86.3%",
+      "scoreType": "percentage",
+      "courses": ["Mathematics", "Science", "English", "Social Studies"],
+      "icon": "🏫"
+    }
+  ],
+  "skills": {
+    "languages": [
+      { "name": "JavaScript", "level": 88, "icon": "⚡" },
+      { "name": "Java", "level": 75, "icon": "☕" },
+      { "name": "C++", "level": 82, "icon": "🔧" },
+      { "name": "C", "level": 70, "icon": "💻" },
+      { "name": "C#", "level": 70, "icon": "💻" },
+      { "name": "Python", "level": 70, "icon": "💻" }
+    ],
+    "frontend": [
+      { "name": "React.js", "level": 85, "icon": "⚛️" },
+      { "name": "HTML5", "level": 92, "icon": "🌐" },
+      { "name": "CSS3", "level": 88, "icon": "🎨" },
+      { "name": "Tailwind CSS", "level": 87, "icon": "🌊" }
+    ],
+    "backend": [
+      { "name": "Node.js", "level": 80, "icon": "🟢" },
+      { "name": "Express.js", "level": 78, "icon": "🚀" },
+      { "name": "REST APIs", "level": 85, "icon": "🔌" }
+    ],
+    "database": [
+      { "name": "MongoDB", "level": 80, "icon": "🍃" },
+      { "name": "MySQL", "level": 65, "icon": "🗄️" }
+    ],
+    "tools": [
+      { "name": "Git & GitHub", "level": 85, "icon": "🐙" },
+      { "name": "Postman", "level": 80, "icon": "📮" },
+      { "name": "VS Code", "level": 92, "icon": "🖥️" },
+      { "name": "Google APIs", "level": 65, "icon": "🔍" }
+    ]
+  },
+  "projects": [
+    {
+      "id": 1,
+      "title": "AgroSustain",
+      "subtitle": "Full Stack Agricultural Platform",
+      "description": "Engineered a MERN-stack agricultural platform providing data-driven insights and comprehensive farming management tools with admin approval workflows.",
+      "longDescription": "A comprehensive MERN-stack solution for modern agriculture. Features RESTful APIs, MongoDB schemas for users/orders/educational content, admin approval workflows, and 30% faster load speeds through optimized JS component rendering.",
+      "tech": ["React", "Node.js", "MongoDB", "Express", "Tailwind CSS", "REST APIs"],
+      "github": "https://github.com/amit123-bhk/AgroSustain",
+      "live": "#",
+      "duration": "Dec 2025 – Mar 2026",
+      "highlights": ["30% faster load speed", "RESTful API architecture", "Admin approval workflows"],
+      "color": "#00D4AA",
+      "emoji": "🌾"
+    },
+    {
+      "id": 2,
+      "title": "File Compression Tool",
+      "subtitle": "Huffman Algorithm Implementation",
+      "description": "Developed a Huffman-based compression system achieving 40–60% text file size reduction using optimal prefix-free encoding and O(n log n) tree construction.",
+      "longDescription": "A modular C++ compression system using min-heap tree construction for O(n log n) performance. Implements bit-level manipulation, priority queues, and optimal Huffman encoding for significant file size reductions.",
+      "tech": ["C++", "DSA", "Min-Heap", "Trees", "Bit Manipulation", "Priority Queue"],
+      "github": "https://github.com/amit123-bhk/Huffman-Coding",
+      "live": null,
+      "duration": "Feb 2025 – Aug 2025",
+      "highlights": ["40-60% size reduction", "O(n log n) complexity", "Bit-level manipulation"],
+      "color": "#6C63FF",
+      "emoji": "🗜️"
+    },
+    {
+      "id": 3,
+      "title": "GameHub",
+      "subtitle": "Responsive Gaming Platform",
+      "description": "Built a responsive Tailwind/JS gaming hub with high-performance DOM manipulation, increasing session duration by 35% and achieving 20% smoother frame rates.",
+      "longDescription": "A fully responsive gaming platform with optimized collision detection, smooth game logic, and intuitive UI/UX. Built with vanilla JS and Tailwind CSS for maximum performance across all devices.",
+      "tech": ["HTML", "CSS", "Tailwind CSS", "JavaScript", "DOM API"],
+      "github": "https://github.com/amit123-bhk/GameHub",
+      "live": "https://amit123-bhk.github.io/GameHub/",
+      "duration": "Dec 2024 – Jan 2025",
+      "highlights": ["35% longer sessions", "20% smoother frame rate", "Zero input lag"],
+      "color": "#FF6B6B",
+      "emoji": "🎮"
+    },
+    {
+  "id": 4,
+  "title": "Coffice",
+  "subtitle": "Geospatial Coffee Shop Finder",
+  "description": "Developed a MERN-stack locator using MongoDB geospatial queries, improving search accuracy by 40% and reducing venue discovery time by 25% for remote workers.",
+  "longDescription": "A sophisticated finder for workspace-friendly cafes featuring real-time location tracking and advanced filtering. Leverages MongoDB 2dsphere indexing and Express for high-concurrency performance.",
+  "tech": ["MongoDB", "Express.js", "React", "Node.js", "Leaflet/Google Maps API"],
+  "github": "https://github.com/amit123-bhk/find-nearest-coffee-shop",
+  "live": "null",
+  "duration": "Nov 2025 – Feb 2026",
+  "highlights": ["40% search precision", "25% faster discovery", "Real-time geolocation"],
+  "color": "#6F4E37",
+  "emoji": "☕"
+  },
+  {
+  "id": 5,
+  "title": "SkyCast",
+  "subtitle": "Real-time Weather Dashboard",
+  "description": "Engineered a dynamic weather application using OpenWeatherMap API, reducing data latency by 15% and improving daily planning efficiency for 50+ active users.",
+  "longDescription": "A sleek, responsive dashboard providing accurate meteorological data. Built with React for component-based modularity and integrated with geolocation services for instant local forecasts.",
+  "tech": ["React.js", "OpenWeatherMap API", "Axios", "CSS3", "JavaScript"],
+  "github": "https://github.com/amit123-bhk/Weather-App",
+  "live": "https://amit123-bhk.github.io/Weather-App/",
+  "duration": "Oct 2025 – Nov 2025",
+  "highlights": ["15% lower latency", "99% data accuracy", "Auto-location sync"],
+  "color": "#4A90E2",
+  "emoji": "🌤️"
+  },
+  {
+  "id": 6,
+  "title": "FinTrack",
+  "subtitle": "Interactive Budget Planner",
+  "description": "Developed a MERN-stack financial dashboard with JWT security, improving user savings tracking by 30% and visual data clarity through Chart.js integration.",
+  "longDescription": "A robust personal finance tool featuring secure authentication and real-time expense visualization. Built to help users categorize spending and achieve financial goals with a data-driven approach.",
+  "tech": ["MongoDB", "Express.js", "React", "Node.js", "Chart.js", "JWT"],
+  "github": "https://github.com/amit123-bhk/Budget-Planner",
+  "live": "null",
+  "duration": "Dec 2025 – Jan 2026",
+  "highlights": ["30% savings increase", "Real-time analytics", "Secure JWT Auth"],
+  "color": "#27AE60",
+  "emoji": "💰"
+  }
+  ],
+  "certificates": [
+    {
+      "id": 1,
+      "name": "Master Backend Development: Node.js and MongoDB 2025",
+      "issuer": "Udemy",
+      "date": "Feb 2026",
+      "link": "https://drive.google.com/file/d/1zXfRHpZ-RioedtXNEAf1EHu-5rvEfFls/view?usp=drive_link",
+      "code":"C-aOb2d260-98bd-440a-b312-a9912940465e",
+      "color": "#A435F0",
+      "emoji": "🟣"
+    },
+    {
+      "id": 2,
+      "name": "Social Networks",
+      "issuer": "NPTEL",
+      "date": "Dec 2025",
+      "link": "https://drive.google.com/file/d/1yaX4eR-Nfg7oP4stzbp2OCXQXC-OBgXG/view?usp=drive_link",
+      "code":"NPTEL25CS65S247500766",
+      "color": "#F59E0B",
+      "emoji": "🟡"
+    },
+    {
+      "id": 3,
+      "name": "JavaScript, jQuery & TypeScript: Full-Stack Web Development",
+      "issuer": "Udemy",
+      "date": "Jan 2025",
+      "link": "https://drive.google.com/file/d/1oESdKUNwLZdcEXCEortPdFcnq-KOL4WY/view?usp=drive_link",
+      "code":"UC-Ocfc3b98-3814-49d5-b19a-fa2db53e77f2",
+      "color": "#A435F0",
+      "emoji": "🟣"
+    },
+    {
+      "id": 4,
+      "name": "Indexing Design Fundamentals",
+      "issuer": "MongoDB University",
+      "date": "Jan 2025",
+      "link": "https://drive.google.com/file/d/1mRIjfMW4SNCYIkigobVsCw1DHNQkbRR-/view?usp=drive_link",
+      "code":"MDB3wisut9q8t",
+      "color": "#00D4AA",
+      "emoji": "🍃"
+    },
+    {
+      "id": 5,
+      "name": "Advanced schema patterns and Antipatterns",
+      "issuer": "MongoDB University",
+      "date": "Jun 2025",
+      "link": "https://drive.google.com/file/d/1iiG22jmJHA5vAuEFLdk9QgZy1Yix2Dok/view?usp=drive_link",
+      "code": "MDB1m8nz12fh0",
+      "color": "#00D4AA",
+      "emoji": "🍃"
+    },
+    {
+      "id": 6,
+      "name": "Computer Programming",
+      "issuer": "iamneo",
+      "date": "May 2025",
+      "link": "https://drive.google.com/file/d/1vO28DFKdQYBc3aYFGVxxOuywxE0YonLh/view?usp=drive_link",
+      "code": "#23bK5AL05M9Aj05k9",
+      "color": "#EF4444",
+      "emoji": "🔴"
+    },
+    {
+      "id": 9,
+      "name": "Data Structures and Algorithm",
+      "issuer": "neo colab",
+      "date": "Dec 2024",
+      "link": "https://drive.google.com/file/d/14_7kzv4Zx-IbzVsyILox8pul_F_VkDAh/view?usp=drive_link",
+      "code": "IIAFOBGIBHIB110e8",
+      "color": "#EF4444",
+      "emoji": "🔴"
+    },
+    {
+      "id": 7,
+      "name": "Full-Stack Development",
+      "issuer": "Chiper School",
+      "date": "Jul 2025",
+      "link": "https://drive.google.com/file/d/1yOwbp2jq3CF62p50XwD9yEHjpnL3_t1J/view?usp=drive_link",
+      "code": "#CSW2025-12523",
+      "color": "#A435F0",
+      "emoji": "🟣"
+    },
+    {
+      "id": 8,
+      "name": "Object Oriented Programming(c++)",
+      "issuer": "neo colab",
+      "date": "Dec 2024",
+      "link": "https://drive.google.com/file/d/1yOwbp2jq3CF62p50XwD9yEHjpnL3_t1J/view?usp=drive_link",
+      "code": "25cM6Aj05k9D13dm7",
+      "color": "#EF4444",
+      "emoji": "🔴"
+    },
+    {
+      "id": 10,
+      "name": "Java Programming",
+      "issuer": "iamNeo",
+      "date": "May 2025",
+      "link": "https://drive.google.com/file/d/1vYzWO05w5PdgeiiogJ2ZIWbJXe1PmTjp/view?usp=drive_link",
+      "code": "29cm6028B71bN5509",
+      "color": "#EF4444",
+      "emoji": "🔴"
+    },
+    {
+      "id": 11,
+      "name": "Web Development Fundamentals",
+      "issuer": "Chiper School",
+      "date": "Jun 2025",
+      "link": "https://drive.google.com/file/d/1PTrhEJIB8BOEgyECS5JfZb10ZqhVeYXW/view?usp=drive_link",
+      "code": "CSW2025-11353",
+      "color": "#A435F0",
+      "emoji": "🟣"
+    },
+    {
+      "id": 12,
+      "name": "Computational Theory: Language Principle & Finite Automata Theory",
+      "issuer": "Infosys",
+      "date": "Aug 2025",
+      "link": "https://drive.google.com/file/d/1J6qCX4ukEUJUzMfnDW6VxC77Chf6E00_/view?usp=drive_link",
+      "Code": "CSW2025-11353",
+      "color": "#A435F0",
+      "emoji": "🟣"
+    }
+  ],
+  "achievements": [
+    {
+      "id": 1,
+      "title": "CodeXtreme 2.0 – Neo Codeathon",
+      "description": "Secured 10th rank among 500+ students in a competitive coding contest.",
+      "icon": "🏆",
+      "category": "Competitive Programming"
+    },
+    {
+      "id": 2,
+      "title": "Code-A-Haunt Hackathon",
+      "description": "Secured 15th rank among 150 teams in a national-level hackathon.",
+      "icon": "🥈",
+      "category": "Hackathon"
+    },
+    {
+      "id": 3,
+      "title": "Gold Medalist – Debate & Extempore",
+      "description": "Won Gold Medal at NCC CATE and NCC AITC for Debate & Extempore competition.",
+      "icon": "🥇",
+      "category": "Leadership"
+    },
+    {
+      "id": 4,
+      "title": "100+ LeetCode Problems Solved",
+      "description": "Consistently solving algorithmic challenges to sharpen DSA skills.",
+      "icon": "💻",
+      "category": "Competitive Programming"
+    }
+  ],
+  "training": [
+    {
+      "id": 1,
+      "company": "Cipher Schools",
+      "role": "Full-Stack Development Trainee",
+      "duration": "Jun 2025 – Jul 2025",
+      "type": "Certificate Program",
+      "responsibilities": [
+        "Completed a rigorous 70-hour curriculum on the full software development lifecycle",
+        "Mastered concepts in database management, API integration, and responsive UI development",
+        "Utilized Web Storage API for persistent high-scores, improving returning user engagement by 15%",
+        "Built scalable web applications from frontend design to backend architecture"
+      ],
+      "color": "#00D4AA"
+    },
+    {
+  "id": 2,
+  "company": "Infosys",
+  "role": "Web Developer Intern",
+  "duration": "Jun 2025 – Aug 2025",
+  "type": "Internship",
+  "responsibilities": [
+    "Engineered scalable frontend components using modern JavaScript frameworks to enhance modularity",
+    "Optimized client-side rendering logic, resulting in a measurable 20% increase in page performance",
+    "Streamlined data flow between RESTful microservices and UI layers for seamless user experiences",
+    "Contributed to code reviews and Agile sprints, ensuring alignment with enterprise-grade coding standards"
+  ],
+  "color": "#007CC3"
+  }
+  ],
+  "competitive": {
+    "platforms": [
+      { "name": "LeetCode", "problems": "100+", "rating": "Active", "icon": "🟠", "url": "https://leetcode.com/u/null_pointer_X/" },
+      { "name": "CodeChef", "problems": "50+", "rating": "2★", "icon": "⭐", "url": "https://codechef.com" },
+      { "name": "HackerRank", "problems": "30+", "rating": "5★", "icon": "🟢", "url": "https://hackerrank.com" },
+      { "name": "GeeksforGeeks", "problems": "30+", "rating": "5★", "icon": "🟢", "url": "https://www.geeksforgeeks.org/profile/amityadapnw9" }
+    ],
+    "hackathons": [
+      { "name": "CodeXtreme 2.0", "rank": "10th / 500", "type": "Coding Contest" },
+      { "name": "Code-A-Haunt", "rank": "15th / 150 teams", "type": "Hackathon" }
+    ]
+  },
+  "research": {
+    "interests": ["Machine Learning in Agriculture", "Distributed Systems", "Algorithm Optimization", "Web Performance"],
+    "applications": [
+      { "name": "AgroSustain Platform", "description": "Data-driven agricultural insights system built for Indian farmers" },
+      { "name": "Huffman Compression Engine", "description": "Research into optimal prefix-free encoding and compression algorithms" }
+    ],
+    "futureInterests": ["AI/ML Integration in Web Apps", "Microservices Architecture", "Cloud-Native Development"]
+  }
+}
